@@ -1,0 +1,6 @@
+build/
+build-horos/
+dist/
+.DS_Store
+test_core
+build-tests/

@@ -1,0 +1,15 @@
+MR Heart
+Copyright (c) 2026 Artem Sobolev. BSD 3-Clause licence (LICENSE).
+
+Ventricle model: MONAI Model Zoo, ventricular_short_axis_3label 0.3.2, Copyright (c) 2022 Eric Kerfoot,
+MIT licence (Sources/Model/LICENSE-model.txt). Weights converted to another file format.
+
+The idea of the plugin comes from MRHeart by Konrad Werys (https://github.com/MRKonrad/MRHeart, MIT licence);
+no code of it is used.
+
+Normal values: Kawel-Boehm N, et al. J Cardiovasc Magn Reson 2025;27:101853 (CC BY 4.0);
+Valsangiacomo Buechel ER, et al. J Cardiovasc Magn Reson 2009;11:19.
+
+The toolbar icon is made from a cardiac MR image supplied by the author, with coloured contours drawn on it.
+
+Plugin SDK headers in third_party/: GNU LGPL v3.
